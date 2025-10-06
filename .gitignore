@@ -10,3 +10,7 @@ wvkbd
 config.h
 wvkbd-mobintl
 wvkbd-deskintl
+compile_commands.json
+.direnv/
+.ccls-cache/
+
